@@ -1,0 +1,23 @@
+{
+  "host": "127.0.0.1",
+  "port": 3306,
+  "user": "root",
+  "password": "",
+  "backup_scope": "all_non_system",
+  "backup_format": "split_by_table",
+  "database": "",
+  "databases": [],
+  "excluded_databases": [
+    "information_schema",
+    "mysql",
+    "performance_schema",
+    "sys"
+  ],
+  "output_dir": "backups",
+  "file_prefix": "mysql_user_databases",
+  "mysql_path": "",
+  "mysqldump_path": "",
+  "use_databases_option": true,
+  "order_by_primary": true,
+  "extra_mysqldump_args": []
+}

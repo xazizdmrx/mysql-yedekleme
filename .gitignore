@@ -1,0 +1,10 @@
+config.json
+backups/
+logs/
+recovered_sql/
+recovery_data/
+recovery_tmp/
+recovery_work/
+*.sql
+*.sql.tmp
+__pycache__/
